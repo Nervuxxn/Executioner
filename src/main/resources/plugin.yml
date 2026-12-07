@@ -1,0 +1,9 @@
+name: Executioner
+version: 1.0.0
+main: dev.executioner.ExecutionerPlugin
+api-version: '26.3'
+description: The Executioner netherite sword (lightning crits + stun).
+commands:
+  executioner:
+    description: Open the Executioner enchant menu
+    aliases: [exe]
